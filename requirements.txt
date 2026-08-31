@@ -1,0 +1,6 @@
+streamlit
+pandas
+PyMuPDF
+Pillow
+python-docx
+openpyxl
